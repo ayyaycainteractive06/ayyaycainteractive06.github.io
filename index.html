@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIXELS by Ayyayca Interactive</title>
+<meta name="description" content="PIXELS, a pixel animal-rescue puzzle game for Android by Ayyayca Interactive.">
+<style>
+  :root {
+    --bg: #f7f4fc;
+    --card: #ffffff;
+    --text: #2a2338;
+    --muted: #5f5873;
+    --accent: #7a3fe0;
+    --line: #e4ddf2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17131f;
+      --card: #211b2d;
+      --text: #ece8f5;
+      --muted: #b3aac6;
+      --accent: #b48cff;
+      --line: #352c47;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px 24px;
+  }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  p, li { color: var(--text); }
+  .meta { color: var(--muted); margin: 0 0 20px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid var(--line); }
+  th { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+  .table-wrap { overflow-x: auto; }
+  .summary { background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+  .summary ul { margin: 6px 0; }
+  footer { color: var(--muted); font-size: 0.9rem; margin-top: 28px; text-align: center; }
+  .hero { text-align: center; }
+  .hero img { width: 128px; height: 128px; border-radius: 28px; image-rendering: auto; }
+  .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; font-weight: 600; }
+</style>
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<div class="card hero">
+<img src="icon.png" alt="PIXELS app icon">
+<h1>PIXELS</h1>
+<p class="meta">A pixel animal-rescue puzzle game for Android by <strong>Ayyayca Interactive</strong>.</p>
+<p>Clear the colourful pixel pictures with conveyor belts and rescue hundreds of animals across 520 levels.</p>
+<div class="links">
+  <a class="btn" href="privacy.html">Privacy Policy</a>
+  <a class="btn" href="mailto:ayyaycainteractive06@gmail.com">Contact</a>
+</div>
+</div>
+<footer>&copy; 2026 Ayyayca Interactive</footer>
+</main>
+</body>
+</html>
